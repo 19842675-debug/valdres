@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VALDRÉS - Pizzas Artesanales, Hamburguesas & Tacos</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  body{background:#FFF8EB;color:#222}
+  header{background:#fff;color:#0B5C2E;padding:28px 20px 20px;text-align:center;border-bottom:4px solid #0B5C2E}
+  header img{max-width:320px;width:90%;height:auto}
+  header p{color:#555;margin-top:8px;font-size:14px}
+  .btn-wa{display:inline-block;background:#25D366;color:#fff;padding:14px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:16px}
+  nav{display:flex;gap:8px;overflow:auto;padding:12px;background:#0B5C2E;position:sticky;top:0;z-index:10}
+  nav a{color:#fff;text-decoration:none;background:#083F20;padding:8px 14px;border-radius:20px;white-space:nowrap}
+  .container{max-width:900px;margin:auto;padding:16px}
+  h2{background:#0B5C2E;color:#fff;padding:12px 16px;border-radius:10px;margin:28px 0 12px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.1)}
+  .card .info{padding:12px}
+  .price{color:#E60000;font-weight:bold;font-size:19px;margin-top:6px}
+  .desc{font-size:13px;color:#666;margin-top:4px}
+  .rojo{color:#E60000;font-weight:bold}
+  .foto-menu{width:100%;max-width:900px;display:block;margin:12px auto;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  footer{background:#0B5C2E;color:#fff;text-align:center;padding:24px;margin-top:30px}
+  @media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.jpg" alt="VALDRÉS">
+  <p>Pizzas Artesanales • Hamburguesas • Tacos • Birria • Banquetes</p>
+  <p style="color:#222">📍 Calle Principal, Pasaje La Ramada, San José Los Sitios</p>
+  <a class="btn-wa" href="https://wa.me/50376331647?text=Hola%20Valdr%C3%A9s%2C%20quiero%20hacer%20un%20pedido" target="_blank">📱 PEDIR POR WHATSAPP - 7633-1647</a>
+</header>
+
+<nav>
+  <a href="#entradas">Entradas</a><a href="#pizzas">Pizzas</a><a href="#banquetes">Banquetes</a><a href="#personales">Personales</a><a href="#burgers">Hamburguesas</a><a href="#birria">Birria</a><a href="#bebidas">Bebidas</a>
+</nav>
+
+<div class="container">
+
+<h2 id="entradas">🌿 ENTRADAS</h2>
+<img class="foto-menu" src="entradas.jpg" alt="Entradas Valdres">
+<div class="grid">
+  <div class="card"><div class="info"><b>Pan con ajo (4 unidades)</b><div class="price">$2.50</div></div></div>
+  <div class="card"><div class="info"><b>Nuditos de ajo (8 unidades)</b><div class="price">$2.00</div></div></div>
+  <div class="card"><div class="info"><b>Nuggets (6 nuggets y papas fritas)</b><div class="price">$4.00</div></div></div>
+  <div class="card"><div class="info"><b>Papas fritas</b><div class="price">$2.50</div></div></div>
+</div>
+
+<h2 id="pizzas">🍕 LAS MEJORES PIZZAS DE ESPECIALIDAD</h2>
+<img class="foto-menu" src="c:\Users\MINEDUCYT\Downloads\WhatsApp Image 2026-12-06 at 9.18.51 AM (1).jpeg" alt="Pizzas Especialidad Valdres">
+<div class="grid">
+  <div class="card"><div class="info"><b>Suprema</b><div class="desc">Salsa de tomate, jamón, pepperoni, carne, vegetales, hongos, aceitunas y hierbas italianas</div><div class="price">8pz $9.50 | 12pz $13.50</div></div></div>
+  <div class="card"><div class="info"><b>Camarones</b><div class="desc">Salsa blanca, hongos, camarones frescos, cilantro y hierbas italianas</div><div class="price">8pz $10.00 | 12pz $14.00</div></div></div>
+  <div class="card"><div class="info"><b>Carnívora</b><div class="desc">Salsa de tomate, salami, pepperoni, jamón virginia, carne, tocino ahumado y hierbas italianas</div><div class="price">8pz $9.50 | 12pz $13.00</div></div></div>
+  <div class="card"><div class="info"><b>Hawaiana</b><div class="desc">Salsa de tomate, jamón virginia, tocino ahumado, cebolla morada, trozos de piña y hierbas italianas</div><div class="price">8pz $9.50 | 12pz $13.00</div></div></div>
+  <div class="card"><div class="info"><b>Pechuga de Pollo</b><div class="desc">Salsa blanca, maíz dulce, cebolla morada, trozos de pechuga de pollo y hierbas aromáticas</div><div class="price">8pz $9.50 | 12pz $13.00</div></div></div>
+  <div class="card"><div class="info"><b>Hongos</b><div class="desc">Salsa blanca, hongos, hierbas italianas y cilantro fresco</div><div class="price">8pz $8.50 | 12pz $12.00</div></div></div>
+  <div class="card"><div class="info"><b>Las de un ingrediente</b><div class="desc">Jamón, pepperoni, salami o carne</div><div class="price">8pz $6.00 | 12pz $8.50</div></div></div>
+  <div class="card"><div class="info"><b>Extras</b><div class="desc">Chile verde, cebolla, tomate <span class="rojo">$0.50 c/u</span> | Aceitunas, hongos <span class="rojo">$0.75 c/u</span> | Queso parmesano <span class="rojo">$0.25</span> | Doble queso mozzarella <span class="rojo">$2.00</span></div></div></div>
+</div>
+
+<h2 id="banquetes">🎉 PARA COMPARTIR - BANQUETES</h2>
+<img class="foto-menu" src="banquetes.jpg" alt="Banquetes y Personales Valdres">
+<div class="grid">
+  <div class="card"><div class="info"><b>Cheros - <span class="rojo">$10.00</span></b><div class="desc">1 pizza de 12 piezas de un ingrediente, 6 nuditos de ajo y 1 soda de 1.5 lt</div></div></div>
+  <div class="card"><div class="info"><b>Familiar - <span class="rojo">$18.50</span></b><div class="desc">2 pizzas de 12 piezas de un ingrediente, 6 nuditos de ajo y 1 soda de 1.5 lt</div></div></div>
+  <div class="card"><div class="info"><b>Supremo - <span class="rojo">$27.00</span></b><div class="desc">2 pizzas de 12 piezas de especialidad (no aplica pizza de camarones), 6 nuditos de ajo y 1 soda de 1.5 lt</div></div></div>
+</div>
+
+<h2 id="personales">🍕 PERSONALES</h2>
+<div class="grid">
+  <div class="card"><div class="info"><b>1 Ingrediente - <span class="rojo">$4.50</span></b><div class="desc">1 pizza personal, 6 nuditos de ajo y 1 soda pequeña</div></div></div>
+  <div class="card"><div class="info"><b>Especialidad Suprema o Hawaiana - <span class="rojo">$5.25</span></b></div></div>
+  <div class="card"><div class="info"><b>Especialidad Camarón o Pechuga - <span class="rojo">$6.25</span></b></div></div>
+</div>
+
+<h2 id="burgers">🍔 HAMBURGUESAS</h2>
+<p style="font-size:13px"><b>PRECIOS INCLUYEN PAPAS Y SODA</b></p>
+<img class="foto-menu" src="hamburguesas.jpg" alt="Hamburguesas Valdres">
+<div class="grid">
+  <div class="card"><div class="info"><b>Nuggets BBQ - <span class="rojo">$6.50</span></b><div class="desc">Nuggets de pollo, carne de res, tomate, cebolla, pepinillos. Acompañada de aderezo barbacoa.</div></div></div>
+  <div class="card"><div class="info"><b>Camarones - <span class="rojo">$7.00</span></b><div class="desc">Carne de res, tomate, cebolla, pepinillos, costra de queso y camarones. Con aderezo de tu elección.</div></div></div>
+  <div class="card"><div class="info"><b>Tocino - <span class="rojo">$6.50</span></b><div class="desc">Carne de res, tomate, cebolla, pepinillos, y deliciosas tiras de tocino ahumado, queso americano y aderezo de tu elección.</div></div></div>
+  <div class="card"><div class="info"><b>Hawaiana - <span class="rojo">$6.50</span></b><div class="desc">Carne de res, tomate, cebolla, pepinillos, queso americano y piña gratinada con queso mozzarella y aderezo de tu elección.</div></div></div>
+  <div class="card"><div class="info"><b>Doble Carne - <span class="rojo">$6.50</span></b><div class="desc">Doble carne de res, doble queso americano, tomate, cebolla, pepinillos y aderezo de tu elección.</div></div></div>
+  <div class="card"><div class="info"><b>Clásica - <span class="rojo">$5.50</span></b><div class="desc">Carne de res, tomate, cebolla, pepinillos, queso americano y aderezo de tu elección.</div></div></div>
+</div>
+<p style="margin-top:12px;font-size:13px"><b>Aderezos:</b> Chipotle, Cheddar y BBQ</p>
+<p style="font-size:13px"><b>Extras:</b> Carne <span class="rojo">$1.00</span> | Queso americano <span class="rojo">$0.35</span> | Costra de queso <span class="rojo">$1.00</span> | Aderezo <span class="rojo">$0.50</span></p>
+
+<h2 id="birria">🌮 TACOS Y BIRRIA - DISPONIBLES TODOS LOS DÍAS</h2>
+<img class="foto-menu" src="birria.jpg" alt="Tacos y Birria Valdres">
+<div class="grid">
+  <div class="card"><div class="info"><b>Tacos de Camarón - <span class="rojo">$6.50</span></b><div class="desc">Orden incluye 3 tacos grandes con costra de queso, lechuga, cebolla curtida y aderezo de cilantro.</div></div></div>
+  <div class="card"><div class="info"><b>Tacobirria - <span class="rojo">$5.00</span></b><div class="desc">Orden incluye 3 tacos grandes, carne de res, queso mozzarella, cebolla, cilantro. Acompañados con rábano y caldo de birria.</div></div></div>
+  <div class="card"><div class="info"><b>Ramen de Birria - <span class="rojo">$4.00</span></b><div class="desc">Caldo de birria (grande), fideos, carne, cebolla y cilantro.</div></div></div>
+  <div class="card"><div class="info"><b>Combo Birria - <span class="rojo">$6.00</span></b><div class="desc">Incluye 2 tacos grandes, 1 ramen pequeña y 1 soda pequeña.</div></div></div>
+</div>
+
+<h2 id="bebidas">🥤 BEBIDAS</h2>
+<img class="foto-menu" src="bebidas.jpg" alt="Bebidas Valdres">
+<div class="grid">
+  <div class="card"><div class="info"><b>FRÍAS</b><div class="desc">Horchata <span class="rojo">$1.50</span><br>Frozen (piña, papaya, sandía, mango, maracuyá y horchata) <span class="rojo">$2.00</span><br>Frozen (fresa) <span class="rojo">$2.50</span><br>Smoothie (piña, papaya, sandía, mango y maracuyá) <span class="rojo">$2.50</span><br>Smoothie (fresa) <span class="rojo">$3.00</span><br>Frappé (oreo, vainilla, chocolate) <span class="rojo">$2.50</span><br>Soda lata <span class="rojo">$1.00</span><br>Soda 1.5lt <span class="rojo">$1.50</span><br>Agua en botella <span class="rojo">$0.50</span></div></div></div>
+  <div class="card"><div class="info"><b>CALIENTES</b><div class="desc">Café <span class="rojo">$0.75</span><br>Café con leche <span class="rojo">$1.00</span><br>Chocolate <span class="rojo">$0.75</span><br>Chocolate con leche <span class="rojo">$1.00</span></div></div></div>
+</div>
+
+</div>
+<footer>
+  <h3>VALDRÉS</h3>
+  <p>Pizzas Artesanales, Hamburguesas & Tacos</p>
+  <p>📍 Calle Principal, Pasaje La Ramada, San José Los Sitios</p>
+  <p>WhatsApp: 7633-1647 | ¿Ya pediste hoy?</p><br>
+  <a class="btn-wa" href="https://wa.me/50376331647?text=Hola%20Valdr%C3%A9s%2C%20quiero%20hacer%20un%20pedido">Pedir por WhatsApp</a>
+</footer>
+</body>
+</html>
